@@ -1,0 +1,15 @@
+from datetime import datetime
+
+title = input("Event title: ")
+yr = input("Year: ")
+mo = input("Month: ")
+dy = input("Day: ")
+
+mo_name = datetime.strptime(mo).strftime
+
+print("\nFormatted Output:")
+print("Event:", title.upper())
+print(f"Date: {mo_name} {dy}, {yr}")
+print("Year:", yr)
+print("Month:", mo_name)
+print("Day:", dy)
