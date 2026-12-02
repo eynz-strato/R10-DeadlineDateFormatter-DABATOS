@@ -3,7 +3,7 @@ year = input("Enter year: ")
 month = input("Enter month: ")
 day = input("Enter day: ")
 
-month_name = datetime.strptime(month, "%m").strftime("%B")
+month_name = datetime.strptime(month).strftime
 
 event_title = title.upper()
 formatted_date = f"{month_name} {day}, {year}"
